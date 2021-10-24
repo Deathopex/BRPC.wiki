@@ -1,1 +1,1 @@
-Welcome to the BRPC wiki!
+Актуальная версия - 1.1. https://github.com/Deathopex/BRPC/releases
